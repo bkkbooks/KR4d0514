@@ -23,11 +23,11 @@ assets:
   - {seq: 3, filename: KR4d0514_003-WYG.yaml, hash: 'sha256:978734e0a2dcd8ff6aed74d9f5381bc49317068a2cbae5b0ae17dad9dc5858b9'}
   - {seq: 4, filename: KR4d0514_004-WYG.yaml, hash: 'sha256:0e7eaae1fb52a0791b2167eee85fc8e694d10cee610fe0ce8a01c0f3aa87efff'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0514_000-WYG.markers.yaml, hash: 'sha256:b0881fb95d9df8ed24a55d8fc6d37462d7869192e79b9ff2ff64ae83a7a52e56'}
-  - {seq: 1, role: markers, filename: assets/KR4d0514_001-WYG.markers.yaml, hash: 'sha256:200bb959688075321dd1d7fab7f1765e782cd461ab1526949fd36c84c8646217'}
-  - {seq: 2, role: markers, filename: assets/KR4d0514_002-WYG.markers.yaml, hash: 'sha256:9499297d7387dec05e94fa1e05835aa63ea7d3b88702de087165fbb73de21d30'}
-  - {seq: 3, role: markers, filename: assets/KR4d0514_003-WYG.markers.yaml, hash: 'sha256:00c6d3981e95231971408f8f8a9d15e0988bde2cff7b3ff98ba10f88eaaff370'}
-  - {seq: 4, role: markers, filename: assets/KR4d0514_004-WYG.markers.yaml, hash: 'sha256:ecd97fdd5f7fa8c2b8dd4d80a5463ed0ec13fe1138d8ea52ea575cfdd4b1d380'}
+  - {seq: 0, role: markers, filename: assets/KR4d0514_000-WYG.markers.yaml, hash: 'sha256:93dc0b5bb019e851777ad2539b89338c6276463d0ba27d6f420d6c7385bee6ec'}
+  - {seq: 1, role: markers, filename: assets/KR4d0514_001-WYG.markers.yaml, hash: 'sha256:6242e300537ff3fb11dacf7e5286d30d6f4b9d42b7d8d5e13d8589693b101e39'}
+  - {seq: 2, role: markers, filename: assets/KR4d0514_002-WYG.markers.yaml, hash: 'sha256:4594973b0acd9527abe978b752a69c276aedbfab4a0bf74adb230a3ada3594e2'}
+  - {seq: 3, role: markers, filename: assets/KR4d0514_003-WYG.markers.yaml, hash: 'sha256:cff3b1df1dcc56f004a66f9a820bfa960a5b4e9b3946b8eca8c758275de046b6'}
+  - {seq: 4, role: markers, filename: assets/KR4d0514_004-WYG.markers.yaml, hash: 'sha256:39e45d706767b1763644c1e70357e487b3f4d9a8e2095aebe24f5e6663a503b0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -79,4 +79,4 @@ table_of_contents:
   label: 卷四
   type: section
   level: 1
-hash: sha256:cb7f1fee82344a65e49c2c65a40d607a26c6da0fe36aaf73cbb2eab6d7a3e9a5
+hash: sha256:1cae494858f78df9abc5b5441f09ccd3abbc3a66b1036fe7654f68697e98715e
